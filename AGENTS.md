@@ -33,6 +33,7 @@
 
 ## On-Demand Skills (`.agents/skills/`)
 Load these only when the task matches:
+- `repo-bootstrap`: Scaffold a new repo from an idea and auto-fill commands & architecture map.
 - `token-discipline`: Deep context-saving patterns for large repos.
 - `investigate-and-patch`: Root-cause diagnosis before editing + minimal surgical fix.
 - `subagent-delegation`: Splitting large or noisy tasks across isolated subagents.

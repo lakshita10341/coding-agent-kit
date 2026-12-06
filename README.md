@@ -9,7 +9,7 @@ Designed to keep always-on context tiny while giving coding agents strong defaul
 | Component | Purpose |
 | :--- | :--- |
 | [AGENTS.md](./AGENTS.md) | Lean always-on root rules (<100 lines) covering commands, token discipline, PR/git rules, and skill routing |
-| [.agents/skills/](./.agents/skills) | Progressive-disclosure playbooks (`token-discipline`, `pr-workflow`, `code-review`, `verify-before-done`, `investigate-and-patch`, `subagent-delegation`) |
+| [.agents/skills/](./.agents/skills) | Progressive-disclosure playbooks (`repo-bootstrap`, `token-discipline`, `pr-workflow`, `code-review`, `verify-before-done`, `investigate-and-patch`, `subagent-delegation`) |
 | [.agents/hooks.json](./.agents/hooks.json) | Lifecycle hooks: `PreToolUse` safety gate, `PostToolUse` auto-formatter, and `Stop` verification reminder |
 | [.github/pull_request_template.md](./.github/pull_request_template.md) | Structured PR template requiring scope, risk, and post-edit verification output |
 | [docs/architecture-map.md](./docs/architecture-map.md) | Fast onboarding map so sessions start at the right files without wasted searches |
@@ -62,7 +62,7 @@ This installs to `~/.gemini/config/plugins/coding-agent-kit/` (override with `$A
 - `plugin.json` — plugin manifest
 - `rules/AGENTS.md` — universal token, safety, and PR rules (no repo placeholders)
 - `hooks.json` + `hooks/` — safety gate, auto-formatter, and stop verification gate
-- `skills/` — all 6 progressive-disclosure skills
+- `skills/` — all 7 progressive-disclosure skills
 
 To update or remove the global plugin:
 ```bash
