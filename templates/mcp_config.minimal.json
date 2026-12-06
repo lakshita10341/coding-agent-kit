@@ -1,0 +1,10 @@
+{
+  "$comment": "Keep MCP servers minimal per project. Every enabled server injects its tool schemas into every turn.",
+  "mcpServers": {
+    "example-docs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./docs"],
+      "disabled": true
+    }
+  }
+}

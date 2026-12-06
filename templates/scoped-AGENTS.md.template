@@ -1,0 +1,15 @@
+# <Subdirectory Name> Agent Rules
+
+> Place this file inside a subdirectory (e.g., `src/api/AGENTS.md` or `frontend/AGENTS.md`) so these rules only load when the agent works in that area.
+
+## Scope
+- Applies to: `<path/to/subdir>/`
+
+## Local Commands
+- Test: `<subdir test command>`
+- Lint / Typecheck: `<subdir lint command>`
+
+## Local Conventions & Constraints
+- <Framework / API patterns to reuse>
+- <Forbidden patterns or pitfalls specific to this directory>
+- <Key entry points: e.g. `routes.ts`, `models.py`>

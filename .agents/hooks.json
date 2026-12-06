@@ -1,0 +1,39 @@
+{
+  "safety-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command|read_file|write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/safety_gate.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "auto-format": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/auto_format.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "stop-verify-gate": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/stop_verify_gate.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
