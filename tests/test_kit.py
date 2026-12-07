@@ -166,6 +166,7 @@ class GlobalInstallTests(unittest.TestCase):
             self.assertTrue((plugin_dir / "hooks" / "safety_gate.py").is_file())
             self.assertTrue((plugin_dir / "skills" / "pr-workflow" / "SKILL.md").is_file())
             self.assertTrue((plugin_dir / "skills" / "repo-bootstrap" / "SKILL.md").is_file())
+            self.assertTrue((plugin_dir / "skills" / "anti-slop-ui" / "SKILL.md").is_file())
             self.assertFalse(any(plugin_dir.rglob("*.pyc")))
 
             plugin_meta = json.loads((plugin_dir / "plugin.json").read_text(encoding="utf-8"))
